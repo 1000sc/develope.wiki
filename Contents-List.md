@@ -1,4 +1,5 @@
 # 목차
 
 ## IDE Tool
-### 1. [VS Code (Visual Studio Code)] (Visual_Studio_Code_1)
+[DSP CI/CD Guide](dsp-ci-cd-gui)
+### 1. [VS Code (Visual Studio Code)](Visual_Studio_Code_1)
